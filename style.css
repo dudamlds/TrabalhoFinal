@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #bde5f5, #d7f1ff);
+    padding: 20px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: #ffffffee;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    backdrop-filter: blur(10px);
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #0b4a6f;
+}
+
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 600;
+    color: #083b5c;
+}
+
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #8ac7e8;
+    background: #e9f7ff;
+}
+
+button {
+    padding: 14px;
+    border: none;
+    background: #0b84c1;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.2s;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #086a9e;
+}
+
+.hidden {
+    display: none;
+}
+
+#resultado {
+    margin-top: 25px;
+}
+
+/* Roteiro */
+#roteiro li {
+    background: #dff3ff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 5px solid #0b84c1;
+}
+
+/* Checklist */
+.check-item {
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Mensagens */
+.alert {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    background: #ffdcdc;
+    color: #a10000;
+    border: 1px solid #ff9f9f;
+}

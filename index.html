@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejador de Viagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>✈️ Planejador de Viagem</h1>
+
+        <div id="alert" class="alert hidden"></div>
+
+        <div class="form-box">
+            <label>Destino:</label>
+            <input type="text" id="destino" placeholder="Ex: Recife">
+
+            <label>Número de dias:</label>
+            <input type="number" id="dias" min="1" placeholder="Ex: 4">
+
+            <label>Orçamento total (R$):</label>
+            <input type="number" id="orcamento" min="0" placeholder="Ex: 800">
+
+            <button id="btn" onclick="gerarPlanejamento()">Gerar Meu Planejamento</button>
+        </div>
+
+        <div id="resultado" class="hidden">
+            <h2>🌎 Seu Planejamento</h2>
+            <p id="info"></p>
+
+            <h3>🗓 Roteiro Sugerido</h3>
+            <ul id="roteiro"></ul>
+
+            <h3>💰 Estimativa de Gastos</h3>
+            <p id="gastos"></p>
+
+            <h3>📌 Checklist da Viagem</h3>
+            <div id="checklist"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
